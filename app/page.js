@@ -79,6 +79,45 @@ const steps = [
   ["回家照護", "完成後提供整理重點與日常保養提醒，讓漂亮狀態維持更久。"],
 ];
 
+const reviews = [
+  {
+    name: "林小姐",
+    pet: "貴賓犬 / 完整美容套組",
+    quote: "第一次看到我家狗狗洗完澡還這麼放鬆，毛也吹得很蓬鬆漂亮。",
+    detail: "美容師很細心，會先問狗狗怕什麼，也會提醒回家後怎麼梳毛，整體很放心。",
+  },
+  {
+    name: "陳先生",
+    pet: "長毛貓 / 基礎洗澡",
+    quote: "環境乾淨明亮，貓咪剪完指甲和洗澡都沒有太緊張，下次還會再預約。",
+    detail: "全程都有照顧到貓咪情緒，不會硬拉硬吹，接回家後狀態很穩定。",
+  },
+  {
+    name: "阿布爸爸",
+    pet: "柴犬 / 皮膚舒緩洗護",
+    quote: "阿布很怕吹風，但這裡節奏很溫柔，接回來時精神很好，身上味道也很清爽。",
+    detail: "以前洗澡都要抗拒很久，這次店員傳照片更新狀況，整個等待過程安心很多。",
+  },
+  {
+    name: "Nana",
+    pet: "長毛貓 / 除廢毛整理",
+    quote: "貓咪容易緊張，美容師沒有硬來，慢慢安撫後才開始整理，成果比預期自然。",
+    detail: "打結的地方有先溝通處理方式，沒有突然剃太短，回家後毛流也很好整理。",
+  },
+  {
+    name: "可樂姐姐",
+    pet: "柯基 / 日常保養",
+    quote: "預約制不會擁擠，可樂洗完皮膚沒有泛紅，香味也不刺鼻。",
+    detail: "每次都會記錄可樂的習慣和敏感部位，服務很穩定，已經固定回訪半年。",
+  },
+  {
+    name: "Lulu 媽",
+    pet: "馬爾濟斯 / 造型修剪",
+    quote: "造型剪得很有精神，臉部線條乾淨可愛，拍照給朋友看大家都問是哪一家。",
+    detail: "美容師會依照毛量調整造型，不是套版修剪，Lulu 看起來舒服又漂亮。",
+  },
+];
+
 function Icon({ paths }) {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -140,6 +179,69 @@ function EnvironmentCarousel() {
             onClick={() => showSlide(index)}
           />
         ))}
+      </div>
+    </div>
+  );
+}
+
+function ReviewsCarousel() {
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  const showReview = (index) => {
+    setActiveIndex((index + reviews.length) % reviews.length);
+  };
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setActiveIndex((current) => (current + 1) % reviews.length);
+    }, 4600);
+
+    return () => window.clearInterval(timer);
+  }, []);
+
+  const activeReview = reviews[activeIndex];
+
+  return (
+    <div className="reviews">
+      <article className="card quote">
+        <span className="review-kicker">Customer Stories</span>
+        <blockquote>{activeReview.quote}</blockquote>
+        <p>{activeReview.detail}</p>
+      </article>
+      <div className="review-carousel" aria-roledescription="carousel" aria-label="客戶評價輪播">
+        <div className="review-window">
+          <div className="review-track" style={{ transform: `translateX(-${activeIndex * 100}%)` }}>
+            {reviews.map((review) => (
+              <article className="card mini-review" key={review.name}>
+                <div className="stars" aria-label="五星評價">
+                  ★★★★★
+                </div>
+                <p>{review.quote}</p>
+                <strong>{review.name}</strong>
+                <span>{review.pet}</span>
+              </article>
+            ))}
+          </div>
+        </div>
+        <div className="review-actions">
+          <button type="button" aria-label="上一則評價" onClick={() => showReview(activeIndex - 1)}>
+            &lsaquo;
+          </button>
+          <div className="review-dots" aria-label="選擇評價">
+            {reviews.map((review, index) => (
+              <button
+                className={index === activeIndex ? "is-active" : ""}
+                type="button"
+                aria-label={`查看${review.name}的評價`}
+                key={review.name}
+                onClick={() => showReview(index)}
+              />
+            ))}
+          </div>
+          <button type="button" aria-label="下一則評價" onClick={() => showReview(activeIndex + 1)}>
+            &rsaquo;
+          </button>
+        </div>
       </div>
     </div>
   );
@@ -276,28 +378,7 @@ export default function Home() {
 
         <section className="section alt" id="reviews">
           <div className="wrap">
-            <div className="reviews">
-              <article className="card quote">
-                <blockquote>「第一次看到我家狗狗洗完澡還這麼放鬆，毛也吹得很蓬鬆漂亮。」</blockquote>
-                <p>我們相信好的寵物美容不只是變乾淨，更是讓毛孩在過程中被理解、被尊重，慢慢建立安心感。</p>
-              </article>
-              <div className="review-list">
-                <article className="card mini-review">
-                  <div className="stars" aria-label="五星評價">
-                    ★★★★★
-                  </div>
-                  <p>美容師很細心，會先問狗狗怕什麼，也會提醒回家後怎麼梳毛，整體很放心。</p>
-                  <strong>林小姐</strong>
-                </article>
-                <article className="card mini-review">
-                  <div className="stars" aria-label="五星評價">
-                    ★★★★★
-                  </div>
-                  <p>環境乾淨明亮，貓咪剪完指甲和洗澡都沒有太緊張，下次還會再預約。</p>
-                  <strong>陳先生</strong>
-                </article>
-              </div>
-            </div>
+            <ReviewsCarousel />
           </div>
         </section>
 
