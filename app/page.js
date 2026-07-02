@@ -368,6 +368,10 @@ export default function Home() {
                   預約日期
                   <input type="date" name="date" />
                 </label>
+                <label>
+                  期望到店時間
+                  <input type="time" name="arrivalTime" />
+                </label>
                 <label className="full">
                   備註
                   <textarea name="note" placeholder="可填寫毛孩個性、皮膚狀況、打結情形或希望修剪的造型。" />
