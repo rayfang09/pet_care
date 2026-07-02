@@ -611,12 +611,14 @@
 
     .booking {
       display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
+      grid-template-columns: 1fr;
       gap: 28px;
       align-items: start;
     }
 
     .contact-panel {
+      display: grid;
+      gap: 18px;
       padding: 30px;
       background: var(--ink);
       color: white;
@@ -635,7 +637,7 @@
     .contact-lines {
       display: grid;
       gap: 16px;
-      margin-top: 28px;
+      margin-top: 10px;
     }
 
     .contact-line {
@@ -652,7 +654,7 @@
     }
 
     .store-map {
-      margin-top: 26px;
+      margin-top: 8px;
       overflow: hidden;
       border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: 8px;
@@ -661,9 +663,9 @@
     }
 
     .store-map img {
+      display: block;
       width: 100%;
-      aspect-ratio: 1.45;
-      object-fit: contain;
+      height: auto;
     }
 
     .store-map figcaption {
