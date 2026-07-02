@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" role="img" aria-labelledby="title desc">
+  <title id="title">暖爪 Pet Spa 門店位置地圖</title>
+  <desc id="desc">臺中市南屯區惠中里文心路一段385號，位於文心路一段與大墩十一街附近。</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#1e2930" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="pinFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9a7d"/>
+      <stop offset="1" stop-color="#ef6f57"/>
+    </linearGradient>
+    <pattern id="walk" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M3 18h16" fill="none" stroke="#7fbeb8" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="920" height="560" fill="#fff9ef"/>
+  <rect x="0" y="0" width="920" height="560" fill="url(#walk)" opacity="0.2"/>
+
+  <g fill="#f8f1e4" stroke="#eadcc9" stroke-width="2">
+    <rect x="42" y="36" width="150" height="126" rx="8"/>
+    <rect x="248" y="28" width="176" height="156" rx="8"/>
+    <rect x="576" y="28" width="136" height="154" rx="8"/>
+    <rect x="746" y="38" width="128" height="112" rx="8"/>
+    <rect x="62" y="376" width="152" height="128" rx="8"/>
+    <rect x="260" y="356" width="182" height="146" rx="8"/>
+    <rect x="594" y="362" width="136" height="132" rx="8"/>
+    <rect x="770" y="338" width="104" height="158" rx="8"/>
+    <rect x="334" y="218" width="110" height="86" rx="8"/>
+    <rect x="602" y="226" width="138" height="76" rx="8"/>
+  </g>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 288h920" stroke="#a8bac8" stroke-width="74"/>
+    <path d="M0 288h920" stroke="#f4f8fa" stroke-width="4" stroke-dasharray="18 22" opacity="0.72"/>
+    <path d="M490 0v560" stroke="#9fb3c2" stroke-width="78"/>
+    <path d="M548 0v560" stroke="#a9bbc7" stroke-width="44"/>
+    <path d="M490 0v560" stroke="#f4f8fa" stroke-width="4" stroke-dasharray="18 22" opacity="0.7"/>
+    <path d="M548 0v560" stroke="#f4f8fa" stroke-width="3" stroke-dasharray="14 20" opacity="0.65"/>
+    <path d="M530 0v560" stroke="#70b86d" stroke-width="4" opacity="0.85"/>
+  </g>
+
+  <g font-family="'Noto Sans TC', 'Microsoft JhengHei', Arial, sans-serif" font-weight="800" fill="#ffffff">
+    <text x="82" y="300" font-size="24">大墩十一街</text>
+    <text x="654" y="300" font-size="24">大墩十一街</text>
+    <text x="502" y="142" font-size="25" transform="rotate(-90 502 142)">文心路一段</text>
+    <text x="562" y="158" font-size="22" transform="rotate(-90 562 158)">文心路一段</text>
+  </g>
+
+  <g font-family="'Noto Sans TC', 'Microsoft JhengHei', Arial, sans-serif" font-weight="800">
+    <g fill="#6b7b84" opacity="0.82">
+      <text x="78" y="202" font-size="20">惠中里</text>
+      <text x="294" y="205" font-size="18">大墩商圈</text>
+      <text x="646" y="205" font-size="18">寵物友善街區</text>
+      <text x="76" y="350" font-size="18">公益路生活圈</text>
+      <text x="648" y="350" font-size="18">文心商辦區</text>
+    </g>
+
+    <g filter="url(#shadow)">
+      <path d="M475 224c-47 0-84 35-84 78 0 59 84 142 84 142s84-83 84-142c0-43-37-78-84-78z" fill="url(#pinFill)"/>
+      <circle cx="475" cy="302" r="45" fill="#ffffff"/>
+      <path d="M449 306c0-22 15-38 36-38 17 0 31 11 36 27 12 2 22 12 22 25 0 15-12 27-28 27h-54c-15 0-27-11-27-25 0-9 6-17 15-20z" fill="#3aaea6"/>
+      <circle cx="469" cy="305" r="5" fill="#ffffff"/>
+      <circle cx="500" cy="305" r="5" fill="#ffffff"/>
+      <path d="M481 319c7 6 15 6 22 0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <g filter="url(#shadow)">
+      <rect x="326" y="404" width="298" height="88" rx="8" fill="#ffffff"/>
+      <path d="M456 404l20-28 20 28z" fill="#ffffff"/>
+      <text x="356" y="438" font-size="24" fill="#1e2930">暖爪 Pet Spa</text>
+      <text x="356" y="468" font-size="18" fill="#4f626b">臺中市南屯區惠中里文心路一段385號</text>
+    </g>
+
+    <g fill="#3aaea6">
+      <circle cx="302" cy="252" r="12"/>
+      <circle cx="638" cy="252" r="12"/>
+      <circle cx="672" cy="420" r="12"/>
+    </g>
+    <g fill="#ffffff" font-size="16" text-anchor="middle">
+      <text x="302" y="258">P</text>
+      <text x="638" y="258">＋</text>
+      <text x="672" y="426">M</text>
+    </g>
+  </g>
+</svg>
